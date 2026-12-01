@@ -1,0 +1,66 @@
+{
+  "is_sample": false,
+  "name": "Sayan",
+  "username": "sayann-07",
+  "status": "Building cool stuff | Open to Collaborations",
+  "roles": [
+    "Full-Stack Developer",
+    "AI/ML Enthusiast",
+    "Frontend Developer",
+    "Software Developer"
+  ],
+  "location": "Barasat, West Bengal, India",
+  "college": "Adamas University · B.Tech CSE (AI & ML) (2025–2029)",
+  "learning": "AI/ML, DSA, Backend Dev & real-world apps",
+  "orbit_skills": [
+    "python",
+    "javascript",
+    "react",
+    "tailwindcss",
+    "nodedotjs",
+    "postgresql",
+    "supabase",
+    "cplusplus"
+  ],
+  "tech_rings": [
+    {
+      "title": "LANGUAGES & CORE",
+      "color": "#FF8A3D",
+      "items": [
+        "c", "cplusplus", "python", "javascript", "html5", "css3"
+      ]
+    },
+    {
+      "title": "FRONTEND & BACKEND",
+      "color": "#FFD45C",
+      "items": [
+        "react", "tailwindcss", "nodedotjs", "express"
+      ]
+    },
+    {
+      "title": "DATABASE & TOOLS",
+      "color": "#8FD694",
+      "items": [
+        "postgresql", "supabase", "mysql", "git", "github", "vscode"
+      ]
+    }
+  ],
+  "chat": [
+    { "from": "them", "text": "Hey! What kind of things do you like building?" },
+    { "from": "me",   "text": "Full-stack web apps, clean UIs, and practical real-world software." },
+    { "from": "them", "text": "What is your go-to stack for shipping fast?" },
+    { "from": "me",   "text": "React.js + Tailwind CSS on the frontend, Node.js + Express + Postgres/Supabase on the backend." },
+    { "from": "them", "text": "What are you diving deep into right now?" },
+    { "from": "me",   "text": "AI/ML fundamentals, Data Structures & Algorithms, and scalable backend development." },
+    { "from": "them", "text": "Where are you currently studying?" },
+    { "from": "me",   "text": "B.Tech in CSE (AI & ML) at Adamas University (2025–2029), based in Barasat, West Bengal." }
+  ],
+  "competitive_programming": [],
+  "projects": [],
+  "links": [
+    { "label": "GitHub",    "slug": "github",   "color": "#F3EEE6", "url": "https://github.com/sayann-07" },
+    { "label": "LinkedIn",  "slug": "linkedin", "color": "#FFD45C", "url": "https://www.linkedin.com/in/sayan-sekh-sz" },
+    { "label": "Email",     "slug": "gmail",    "color": "#FF8A3D", "url": "mailto:sekhs1243@gmail.com" },
+    { "label": "Portfolio", "slug": "globe",    "color": "#8FD694", "url": "https://sayanz.in/" }
+  ]
+}

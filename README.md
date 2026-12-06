@@ -1,6 +1,5 @@
 <div align="center">
 
-<!-- (1) Header + Profile Views Badge -->
 <img src="profile/cards/01-header.svg" width="100%" alt="Profile Header" />
 
 <br/>
@@ -9,12 +8,10 @@
 
 <br/><br/>
 
-<!-- (2) About Chat -->
 <img src="profile/cards/02-about.svg" width="100%" alt="About Me Chat" />
 
 <br/><br/>
 
-<!-- (3) Tech Stack -->
 <img src="profile/cards/03-tech-stack.svg" width="100%" alt="Tech Stack 3D Rings" />
 
 <br/><br/>

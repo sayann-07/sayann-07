@@ -46,7 +46,8 @@
 <a href="mailto:sekhs1243@gmail.com"><img src="profile/cards/12-btn-3.svg" width="23%" alt="Email" /></a>
 <a href="https://sayanz.in/"><img src="profile/cards/12-btn-4.svg" width="23%" alt="Portfolio" /></a>
 
-<br/><br/>
+<br/>
+<br/>
 
 <img src="profile/cards/12-footer.svg" width="100%" alt="Footer" />
 
